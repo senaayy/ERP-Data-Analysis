@@ -1,0 +1,8 @@
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.fif
+*.npz
+*.tgz
+/gorseller/
+notlar/*.pdf

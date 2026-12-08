@@ -1,0 +1,12 @@
+services:
+  jupyter:
+    build: .
+    container_name: n170-jupyter
+    ports:
+      - "127.0.0.1:8888:8888"   # yalnızca bu bilgisayardan erişilir
+    volumes:
+      - ./notebooks:/proje/notebooks   # notebook'ların bilgisayarında kalır
+      - ./data:/proje/data             # veri imajın içine girmez
+      - mne-ayar:/root/.mne            # MNE ayarları silinmesin
+volumes:
+  mne-ayar:
