@@ -44,7 +44,7 @@ Aynı pencere (110–150 ms), aynı 10 kişi:
 | Ortalama genlik, PO8 (yüz − araba) | −2,56 µV | −4,20 | 0,0023 | 1,33 |
 | Decoding (doğruluk − %50) | +15,5 puan | 10,28 | < 0,0001 | 3,25 |
 
-- **Decoding ≈ 2,5 kat daha hassas.** Luck'ın ERP CORE N170 sonucuyla tutarlı.
+- **Decoding'in etki büyüklüğü ≈ 2,5 kat daha büyük** (aynı 10 kişi, aynı 110–150 ms penceresi: |dz| 3,25'e karşı 1,33). Luck'ın ERP CORE N170 sonucuyla tutarlı.
 - Ders 7'den biraz farklı sayılar (−2,97 µV, p = 0,0012): 100 Hz'e indirildiği için pencere daha az ve biraz kaymış noktalardan hesaplanıyor.
 
 ![](gorseller/30_genlik_vs_decoding.png)
@@ -105,7 +105,7 @@ Etiketler bilerek karıştırıldı (gerçekte hiç bilgi yok), sınıflar denge
 
 ## 9. Öğrendiklerim
 
-- **Decoding, tek denemeden sınıf tahmini:** Bütün kanalların örüntüsünü kullanır; N170'te ortalama genlikten ≈ 2,5 kat daha hassas.
+- **Decoding, tek denemeden sınıf tahmini:** Bütün kanalların örüntüsünü kullanır; N170'te etki büyüklüğü (dz) ortalama genliğinkinin ≈ 2,5 katı.
 - **Sızıntı yok:** Ölçekleme ve her ön işleme adımı çapraz doğrulamanın içinde.
 - **Deneme sayılarını eşitle;** dengesizse doğruluk yalan söyler. AUC sınıf büyüklüğünden etkilenmez.
 - **Uyarandan önceki dönem kontrol:** Orada şans düzeyi beklenir.

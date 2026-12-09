@@ -9,11 +9,11 @@ ERP CORE N170 verisinin (10 katılımcı) MNE-Python ile baştan sona analizi. S
 | Analiz | Sonuç |
 |---|---|
 | N170, PO8, 110–150 ms ortalama genlik | Yüz − araba = −2,91 µV, t(9) = −4,83, p = 0,0009, dz = 1,53 |
-| Decoding (bütün kanallar, doğrusal SVM) | Tepe doğruluk ≈ %68, ≈ 125 ms; 110–150 ms'de ortalama genlikten ≈ 2,5 kat daha hassas |
+| Decoding (bütün kanallar, doğrusal SVM) | Tepe doğruluk ≈ %68, ≈ 125 ms; 110–150 ms'de etki büyüklüğü ortalama genliğinkinin ≈ 2,5 katı (aynı 10 kişi: \|dz\| 3,25'e karşı 1,33) |
 | Decoding, sadece Unicorn'un 8 kanalı | 110–150 ms'de %64 |
 | Zaman-frekans | Resimden sonra arkada alfa azalması (≈ −3 dB); yüz ve arabada benzer |
 
-Yüz–araba farkının büyük kısmı zamanlamadan: yüzün N170'i ≈ 25 ms daha erken.
+Yüzün N170'i daha erken: tepe gecikmesi farkı 18,1 ms (10 kişi, p = 0,0012), %50 kesirli alan farkı 11,9 ms (6 kişi). Tepe genliğinde anlamlı fark yok (p = 0,20); bu yüzden pencerede ölçülen genlik farkının bir kısmı bu zamanlama farkından kaynaklanıyor olabilir.
 
 ## Not defterleri (`notebooks/`)
 

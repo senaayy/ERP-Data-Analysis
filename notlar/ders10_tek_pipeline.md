@@ -42,8 +42,8 @@ PO8 ve PO7/PO8, 110–150 ms ortalama genlik, 10 kişi:
 - **Sonuç büyük ölçüde değişseydi** önce mantık hatası aranırdı (Ek 2).
 
 **Grafikte gecikme farkı:**
-- Yüzün N170 tepesi ≈ 125 ms, arabanınki ≈ 150 ms; iki tepenin derinliği neredeyse aynı (≈ −2 µV).
-- 110–150 ms'de araba hâlâ P1 tepesinde. Pencerede ölçülen farkın büyük kısmı zamanlamadan: Luck'ın "gecikme gibi görünen genlik farkı" (11.4).
+- Büyük ortalamada yüzün N170 tepesi arabanınkinden önce geliyor; iki tepenin derinliği neredeyse aynı (≈ −2 µV). Kişi bazında ölçülen fark Ders 7'de: tepe gecikmesi 18,1 ms (10 kişi), %50 kesirli alan 11,9 ms (6 kişi).
+- 110–150 ms'de araba hâlâ P1 tepesinde. Pencerede ölçülen farkın bir kısmı zamanlamadan kaynaklanıyor olabilir: Luck'ın "gecikme gibi görünen genlik farkı" (11.4). (İki koşucuyu 10. saniyede fotoğraflamak: biri önde görünür, ama sadece daha önce başlamış olabilir.)
 - Yüzün P1'i de daha erken (≈ 90'a karşı ≈ 110 ms): Basit görsel farklar olabilir; karıştırılmış resimlerle kontrol edilmeli.
 
 ## 3. Decoding: Ders 8 ile aynı mı?

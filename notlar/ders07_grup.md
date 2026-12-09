@@ -111,18 +111,20 @@ PO8, 110–150 ms ortalama genlik (µV):
 
 ## 8. Tepe genliği ve gecikme (Luck 10.6–10.8)
 
-| Ölçüm | Yüz | Araba | Fark | p |
-|---|---|---|---|---|
-| Ortalama genlik (110–150 ms) | −1,08 µV | 1,89 µV | −2,97 µV | 0,0012 |
-| Tepe genliği (110–200 ms) | −4,12 µV | −2,94 µV | −1,18 µV | 0,20 |
-| Tepe gecikmesi | 136,1 ms | 154,2 ms | −18,1 ms | 0,0012 |
-| %50 kesirli alan (6 kişi) | | | −11,9 ms | 0,0012 |
+| Ölçüm | Yüz | Araba | Fark | t | p |
+|---|---|---|---|---|---|
+| Ortalama genlik (110–150 ms) | −1,08 µV | 1,89 µV | −2,97 µV | t(9) = −4,67 | 0,00118 |
+| Tepe genliği (110–200 ms) | −4,12 µV | −2,94 µV | −1,18 µV | t(9) = −1,37 | 0,20 |
+| Tepe gecikmesi | 136,1 ms | 154,2 ms | −18,1 ms | t(9) = −4,66 | 0,00118 |
+| %50 kesirli alan (6 kişi) | | | −11,9 ms | t(5) = −6,64 | 0,00117 |
+
+- **Üç satırdaki p ≈ 0,0012 kopyalama hatası değil:** Aynı veriden yeniden hesaplandı (0,001176; 0,001180; 0,001171). Üç farklı testin p değerlerinin dört basamakta aynı çıkması bir tesadüf.
 
 - **Yüz daha erken:** İki gecikme ölçümü de aynı sonucu veriyor; kesirli alanın hesaplanabildiği 6 kişinin 6'sında yüz daha erken.
 - **Tepe genliğinde fark anlamlı değil:** Tepe ölçümü her koşulun dibini kendi zamanında bulur; derinlikler yakın. Ortalama genlik ise sabit pencereye bakar; yüzün dibi pencerenin içinde, arabanınki kısmen dışında. **Ortalama genlikteki farkın bir kısmı zamanlama farkından geliyor olabilir.** (İki koşucuyu 10. saniyede fotoğraflamak: biri önde görünür, ama sadece daha önce başlamış olabilir.)
 - **10 kişiyle "tepe genliğinde fark yok" kesin değil**, sadece gösterilemedi; tepe ölçümü zaten gürültüye duyarlı.
 - **Kesirli alan 4 kişide hesaplanamadı (1, 3, 4, 6):** Bir koşulda dalga sıfırın altına inmiyor (N170, P1'in üstüne biniyor). Sıfıra göre tanımlanan ölçümlerin zayıf noktası; fark dalgası üzerinde ölçmek bir çözüm (Luck 10.8).
-- Bu satırda yüz ve araba ortalamaları farklı kişi gruplarından alındığı için fark sütunuyla tutarlı değil; doğru okuma: 6 kişide yüz ortalama 12 ms daha erken.
+- Kesirli alan satırında yüz ve araba ortalamaları yazılmadı: hesaplanabilen kişi grupları iki koşulda farklı olduğu için fark sütunuyla tutarsız olurdu. Doğru okuma: 6 kişide yüz ortalama 12 ms daha erken.
 
 ## 9. Öğrendiklerim
 - **Tek kişiden sonuç çıkmaz:** 10 kişide etki net, katılımcı 1 tek başına en gürültülü kişiydi.
