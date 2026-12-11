@@ -99,4 +99,4 @@
 
 ## Sıradaki
 
-EEG Kitabım **Bölüm 6**: Luck Bölüm 11 (betik yazma), Ek 2 (sorun giderme) ve Ek 3 (örnek ön işleme boru hattı). Ders 10: bütün adımları tek bir tekrar çalıştırılabilir pipeline'da birleştirmek ve yapay zeka yüzü deneyi için ayarları yazmak.
+EEG Kitabım **Bölüm 6**: Luck Bölüm 11 (betik yazma), Ek 2 (sorun giderme) ve Ek 3 (örnek ön işleme boru hattı). Ders 10: bütün adımları tek bir tekrar çalıştırılabilir pipeline'da birleştirmek.

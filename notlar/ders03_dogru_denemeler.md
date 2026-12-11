@@ -64,7 +64,7 @@ Her denemenin pencere ortalaması → standart sapma ÷ √N. **PO8, 110–150 m
 - Pencereleri deneyip farkın en büyük çıktığını seçersem gürültünün en "şanslı" anını yakalarım. Fark gerçek değil, seçimin kendisinden gelebilir (EEG Kitabım, sızıntı laboratuvarı).
 - −1,59 bile güvenilir değil: farkın belirsizliği ≈ √(1,14² + 1,12²) ≈ 1,6 µV, yani fark kendi belirsizliği kadar.
 - ⚠️ **Uygulamada dikkat:** Ölçüm fonksiyonunun varsayılan penceresini değiştirmek, ana ölçümü istemeden "en iyi görünen" pencereye kaydırır. Ana ölçüm 110–150 ms'de kalır, başka pencereler ayrı hücrede denenir.
-- **Ders:** Pencere veriye bakmadan önce seçilir. Yapay zekâ yüzü deneyinde bunu analizden önce yazacağım (ön kayıt).
+- **Ders:** Pencere veriye bakmadan önce seçilir. Bu yüzden pencere analizden önce yazılır (ön kayıt).
 
 ## 7. Bonus: bootstrap SME ile N170 gecikmesi
 Denemeleri yerine koyarak 1000 kez yeniden çektim, her seferinde 110–220 ms içindeki en negatif noktayı buldum.

@@ -62,16 +62,7 @@ PO8 ve PO7/PO8, 110–150 ms ortalama genlik, 10 kişi:
 - **Pencereyi 40 ms kaydırınca farkın işareti tersine döndü,** ikisi de anlamlı. 150–190 ms'de yüzün N170'i bitmiş, araba tam N170'inin dibinde. Pencereyi sonuçlara bakarak seçen biri istediği yönde sonuç bulabilir. **Pencere önceden seçilir (ön kayıt).**
 - **Sıkı ret eşiği** iki kişiyi %25 kuralıyla dışladı. Etki aynı yönde ve büyüklükte kaldı (dz 1,33); p'deki artış kişi kaybından. Sonuç ret eşiğine duyarlı değil. Sıkı eşik güç kaybettirir; eşik de önceden ve veri kalitesine bakarak seçilir.
 
-## 5. Yapay zeka yüzü deneyi için
-
-- **Koşullar:** gerçek yüz, yapay zeka yüzü, ev. Ölçüm ve decoding aynı kalır.
-- **Unicorn için değişecekler:**
-  - Ekran gecikmesi fotosensörle **ölçülecek**; ERP CORE'un 26 ms'si geçerli değil.
-  - 8 kanal ve göz kanalı yok: ICA zayıf, kırpmalar reddetmeyle yakalanacak.
-  - Çentik filtre 50 Hz.
-- **Ön kayıt (OSF), veri toplamadan önce:** hipotez, kanal ve pencere (literatürden), dışlama kuralları, istatistik testi, katılımcı sayısı.
-
-## 6. Öğrendiklerim
+## 5. Öğrendiklerim
 
 - **İyi bir pipeline:** ayarlar en üstte, küçük parçalar, kaydedilen ara sonuçlar, sessiz hatalara karşı uyarılar.
 - **Tekrarlanabilirlik bir kontroldür:** Farklı yazılmış iki pipeline aynı sonucu veriyorsa kod büyük ihtimalle doğrudur.
@@ -80,4 +71,4 @@ PO8 ve PO7/PO8, 110–150 ms ortalama genlik, 10 kişi:
 
 ## Kitap bitti
 
-EEG Kitabım Bölüm 1–6 tamamlandı (Luck Bölüm 1–12, Ek 1–3, zaman-frekans). Sıradaki: kodu GitHub'a koymak ve yapay zeka yüzü deneyinin ön kaydını yazmak.
+EEG Kitabım Bölüm 1–6 tamamlandı (Luck Bölüm 1–12, Ek 1–3, zaman-frekans). Sıradaki: kodu GitHub'a koymak.
